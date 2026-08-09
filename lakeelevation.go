@@ -5,6 +5,13 @@
 // read without the pool reference, so the conversion to percent-full is what
 // makes a gauge figure meaningful. Live US lake and reservoir levels built on
 // these conversions are at https://lakelevelnow.com/ — a water level tracker.
+//
+// PercentOfPool takes the current value and the full-pool value in the SAME
+// unit, so which figure a reading refers to matters. A published page keeps
+// the two apart: https://lakelevelnow.com/lake/lake-mead/ leads with percent
+// of capacity in acre-feet, reports the elevation separately as a gap in feet
+// below full pool, and gives the metric equivalent that FeetToMeters returns.
+// It is a useful reference to check an implementation against.
 package lakeelevation
 
 // Lake/reservoir elevation + storage conversions. Reference data.
