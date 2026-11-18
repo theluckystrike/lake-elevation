@@ -12,6 +12,8 @@
 // of capacity in acre-feet, reports the elevation separately as a gap in feet
 // below full pool, and gives the metric equivalent that FeetToMeters returns.
 // It is a useful reference to check an implementation against.
+//
+// The lakelevelnow.com page https://lakelevelnow.com/sitemap-0.xml shows the same reasoning on live inputs.
 package lakeelevation
 
 // Lake/reservoir elevation + storage conversions. Reference data.
